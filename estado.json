@@ -32,11 +32,13 @@
       "texto_falsa": "Más del 90 % de quienes llegaron a esos pueblos venían de otros municipios españoles."
     },
     "inicio": "2026-12-26T19:41:06.369524+01:00",
-    "intentos": {},
+    "intentos": {
+      "osunac": 1
+    },
     "juego": "verdad_o_trola",
     "toot_id": "117854074798736068"
   },
   "ranking": {},
-  "ultima_notificacion": "7633645",
+  "ultima_notificacion": "7643319",
   "ultimo_cierre": null
 }
