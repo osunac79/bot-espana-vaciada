@@ -1,0 +1,50 @@
+{
+  "_ayuda": "Glosario compartido por todos los juegos. Cada concepto: termino, definicion (1-2 frases) y fuente. Para usarlo, un juego pasa el id a componer(...).",
+  "conceptos": {
+    "padron": {
+      "termino": "Padrón municipal",
+      "definicion": "Registro de los vecinos de cada municipio. El INE lo revisa cada año y el Gobierno aprueba por real decreto las cifras oficiales de población a 1 de enero.",
+      "fuente": "INE; Real Decreto 1117/2025"
+    },
+    "saldo_vegetativo": {
+      "termino": "Saldo vegetativo",
+      "definicion": "Nacimientos menos defunciones. Si es negativo, mueren más personas de las que nacen.",
+      "fuente": "INE, Indicadores Demográficos Básicos"
+    },
+    "saldo_migratorio": {
+      "termino": "Saldo migratorio",
+      "definicion": "Personas que llegan a vivir a un territorio menos las que se van. Para el INE, cambiar de residencia es fijar o dejar la residencia habitual por al menos doce meses.",
+      "fuente": "INE, Indicadores Demográficos Básicos"
+    },
+    "crecimiento": {
+      "termino": "Crecimiento de la población",
+      "definicion": "Es la suma del saldo vegetativo (nacimientos menos defunciones) y del saldo migratorio (llegadas menos salidas). Un pueblo puede crecer aunque nazcan pocos niños si llega más gente de la que se va.",
+      "fuente": "INE, Indicadores Demográficos Básicos"
+    },
+    "municipio_pequeno": {
+      "termino": "Municipio pequeño",
+      "definicion": "El MITECO llama pequeños municipios a los de menos de 5.000 habitantes. Otras fuentes usan otros cortes, así que conviene comparar solo cifras de una misma fuente.",
+      "fuente": "MITECO, 2025"
+    },
+    "nucleo": {
+      "termino": "Núcleo de población",
+      "definicion": "Para el INE, un conjunto de al menos diez edificaciones que forman calles, plazas u otras vías urbanas. Un municipio puede tener varios núcleos.",
+      "fuente": "INE, Nomenclátor del Padrón Continuo"
+    },
+    "tasa_masculinidad": {
+      "termino": "Tasa de masculinidad",
+      "definicion": "Hombres por cada 100 mujeres. Por encima de 100 hay más hombres que mujeres.",
+      "fuente": "MAPA, indicadores del medio rural 2025"
+    },
+    "degurba": {
+      "termino": "Grado de urbanización",
+      "definicion": "Clasificación europea (DEGURBA) que sitúa cada zona del territorio en ciudades, pueblos o zonas rurales según su densidad de población y su entorno, no según los límites del municipio.",
+      "fuente": "INE, Indicadores Urbanos; Eurostat"
+    },
+    "alojamientos_extrahoteleros": {
+      "termino": "Alojamientos extrahoteleros",
+      "definicion": "Para el INE, los apartamentos turísticos, los campings, los alojamientos de turismo rural y los albergues. Los hoteles se miden aparte.",
+      "fuente": "INE, Encuesta de Ocupación en Alojamientos Turísticos Extrahoteleros"
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "_ayuda": "Cada pregunta tiene 2 frases verdaderas, 1 falsa, la corrección, la fuente y una 'explicacion' (significa, por_que, concepto del glosario y enlace) que se publica como respuesta a la solución. Para añadir una pregunta, copia un bloque y cambia el id y los textos. Cita siempre la fuente.",
+  "preguntas": [
+    {
+      "id": "tamano-municipios",
+      "verdaderas": [
+        "4.975 de los 8.132 municipios de España tienen menos de 1.000 habitantes.",
+        "Solo 68 municipios españoles superan los 100.000 habitantes."
+      ],
+      "falsa": "Más de la mitad de los españoles vive en municipios de más de 100.000 habitantes.",
+      "correccion": "Solo el 40,9 % de la población vive en municipios de más de 100.000 habitantes (1/1/2025).",
+      "fuente": "INE, Censo Anual de Población 2025.",
+      "explicacion": {
+        "significa": "España tiene 8.132 municipios y están muy desigualmente poblados: 4.975 (el 61 %) tienen menos de 1.000 habitantes, mientras que solo 68 superan los 100.000, y en ellos vive el 40,9 % de la población. Los municipios de 1.000 habitantes o menos reúnen alrededor del 3 % de los españoles.",
+        "por_que": "No es solo que falte gente: es que la gente se concentra. Los estudios demográficos describen el mecanismo: los jóvenes se marchan a las ciudades en busca de empleo y estudios (Centre d'Estudis Demogràfics, 2017). Y según el MITECO, en 2018 la mayoría de los municipios de menos de 5.000 habitantes ya tenía más defunciones que nacimientos.",
+        "concepto": "municipio_pequeno",
+        "enlace": "https://www.ine.es/infografias/infografia_censo.pdf"
+      }
+    },
+    {
+      "id": "provincias-municipios",
+      "verdaderas": [
+        "Burgos es la provincia con más municipios: 371.",
+        "Las Palmas es la provincia con menos municipios: solo 34."
+      ],
+      "falsa": "España tiene más de 10.000 municipios.",
+      "correccion": "España tiene 8.132 municipios (1/1/2025).",
+      "fuente": "INE, Censo Anual de Población 2025.",
+      "explicacion": {
+        "significa": "Burgos tiene 371 municipios y Las Palmas, 34. Tener muchos municipios no significa tener mucha población: significa que el territorio está repartido en muchas unidades pequeñas, cada una con su propia administración local. En total, España tiene 8.132.",
+        "por_que": "Un documento del Gobierno de 2020 sobre despoblación señala que a la pérdida de habitantes se suman la dispersión territorial y la baja densidad, que dificultan prestar servicios básicos. Además, un municipio puede incluir varios núcleos de población, y el Nomenclátor del INE da la población de cada uno.",
+        "concepto": "nucleo",
+        "enlace": "https://www.ine.es/infografias/infografia_censo.pdf"
+      }
+    },
+    {
+      "id": "pueblos-ganan",
+      "verdaderas": [
+        "En 2024 los municipios de menos de 5.000 habitantes ganaron 22.020 personas.",
+        "Los pueblos de menos de 5.000 habitantes suman siete años seguidos creciendo."
+      ],
+      "falsa": "Desde 2018 los pueblos de menos de 5.000 habitantes han perdido 163.027 personas.",
+      "correccion": "Al revés: desde 2018 han ganado 163.027 personas.",
+      "fuente": "MITECO, con la revisión del Padrón del INE (dic. 2025).",
+      "explicacion": {
+        "significa": "En 2024 los municipios de menos de 5.000 habitantes ganaron 22.020 personas, el séptimo año seguido al alza. Desde 2018 suman 163.027 más, después de haber perdido 405.371 entre 2011 y 2017.",
+        "por_que": "No crecen porque nazcan más niños: el saldo vegetativo sigue siendo negativo. Crecen porque llega gente: el medio rural atrajo 68.814 personas en 2024, 10.405 más que el año anterior. Y no ocurre igual en todas partes: solo Galicia, Asturias, Extremadura y Castilla y León siguen perdiendo población en el conjunto de sus pequeños municipios.",
+        "concepto": "crecimiento",
+        "enlace": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2025/diciembre/la-poblacion-del-medio-rural-crece-en-espana-por-septimo-ano-con.html"
+      }
+    },
+    {
+      "id": "llegadas",
+      "verdaderas": [
+        "El 79 % de los 6.832 municipios de menos de 5.000 habitantes de 2018 tiene hoy saldo migratorio positivo.",
+        "En siete años, los municipios más pequeños han atraído a 447.667 personas."
+      ],
+      "falsa": "Más del 90 % de quienes llegaron a esos pueblos venían de otros municipios españoles.",
+      "correccion": "Solo alrededor del 40 % venía de otros municipios del país.",
+      "fuente": "MITECO, con datos del Padrón del INE (dic. 2025).",
+      "explicacion": {
+        "significa": "De los 6.832 municipios con menos de 5.000 habitantes en 2018, 5.398 (el 79 %) tienen hoy más llegadas que salidas, incluso entre los de menos de 100 habitantes. En siete años atrajeron a 447.667 personas, y alrededor del 40 % procedía de otros municipios españoles.",
+        "por_que": "Los datos matizan la idea de que todo el crecimiento rural es inmigración extranjera: los extranjeros son el 10,2 % de la población de los pequeños municipios, frente al 14,1 % de la media nacional. En el 83 % de esos municipios el porcentaje queda por debajo de la media nacional, y en el 43 % no llega al 5 %.",
+        "concepto": "saldo_migratorio",
+        "enlace": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2025/diciembre/la-poblacion-del-medio-rural-crece-en-espana-por-septimo-ano-con.html"
+      }
+    },
+    {
+      "id": "periodo-2011-2017",
+      "verdaderas": [
+        "Entre 2011 y 2017 los pueblos pequeños perdieron 405.371 habitantes (un 6,1 %).",
+        "Entonces, todas las comunidades salvo País Vasco y Madrid perdían población en sus pueblos pequeños."
+      ],
+      "falsa": "Desde 2018 los pueblos pequeños han seguido perdiendo población cada año.",
+      "correccion": "2018 fue un punto de inflexión: desde entonces los pueblos pequeños ganan población.",
+      "fuente": "MITECO, con datos del Padrón del INE (dic. 2025).",
+      "explicacion": {
+        "significa": "Entre 2011 y 2017 los municipios de menos de 5.000 habitantes perdieron 405.371 personas (un 6,1 %). Todas las comunidades salvo País Vasco y Madrid perdieron población en sus pueblos pequeños. En 2018 se produjo el punto de inflexión, y desde entonces ganan habitantes.",
+        "por_que": "Según el MITECO, la mayoría de esos municipios tenía saldo vegetativo negativo y, además, se marchaban personas, sobre todo mujeres y jóvenes. Los demógrafos del Centre d'Estudis Demogràfics (2017) explican que la salida de mujeres desequilibra el reparto entre sexos. Hoy se nota: en los municipios pequeños hay 106,5 hombres por cada 100 mujeres (MAPA, 2025).",
+        "concepto": "tasa_masculinidad",
+        "enlace": "https://www.mapa.gob.es/en/dam/jcr:ba1356cf-828e-41e1-9c81-a655d24e0d1f/Resumen%201.1.c283af8837513d1201dc6fb92c241b8c.pdf"
+      }
+    },
+    {
+      "id": "medio-rural",
+      "verdaderas": [
+        "Según el MAPA, 7.441.742 personas viven en el medio rural español (2025).",
+        "Ese 15,2 % de la población ocupa el 83,5 % del territorio."
+      ],
+      "falsa": "El medio rural alberga a más de un tercio de los españoles.",
+      "correccion": "Alberga al 15,2 % de la población.",
+      "fuente": "MAPA, con datos del Padrón (INE) y Eurostat, 2025.",
+      "explicacion": {
+        "significa": "El medio rural tiene 7.441.742 habitantes (el 15,2 % de la población) repartidos por el 83,5 % del territorio. La densidad media es de 17,7 habitantes por km², frente a 97,3 en el conjunto de España.",
+        "por_que": "La baja densidad dificulta prestar servicios básicos, como señala el Gobierno desde 2020. Los indicadores muestran otras brechas: hay 46,2 menores de 15 años por cada 100 personas de 65 o más en el medio rural, frente a 65,9 en los municipios urbanos; la ocupación es del 48,4 % (52,9 % en las ciudades) y el paro de las mujeres rurales, 12,2 %, supera al de los hombres, 9 %. Ojo: el MAPA cuenta 6.329 municipios pequeños (menos de 5.000) y 306 grandes (de 5.000 a 30.000); sus cifras no son las mismas que las del MITECO.",
+        "concepto": "degurba",
+        "enlace": "https://www.mapa.gob.es/en/dam/jcr:ba1356cf-828e-41e1-9c81-a655d24e0d1f/Resumen%201.1.c283af8837513d1201dc6fb92c241b8c.pdf"
+      }
+    },
+    {
+      "id": "turismo-rural",
+      "verdaderas": [
+        "En octubre de 2026 las pernoctaciones en turismo rural subieron un 9,7 % en tasa anual (provisional).",
+        "En 2025, el 8,8 % de las pernoctaciones extrahoteleras fue en turismo rural."
+      ],
+      "falsa": "En 2025, el 52,1 % de las pernoctaciones extrahoteleras fue en turismo rural.",
+      "correccion": "El 52,1 % fue en apartamentos turísticos; el turismo rural fue el 8,8 %.",
+      "fuente": "INE, Encuesta de Ocupación en Alojamientos Turísticos Extrahoteleros.",
+      "explicacion": {
+        "significa": "El turismo rural es una parte pequeña del turismo extrahotelero: el 8,8 % de las pernoctaciones en 2025, frente al 52,1 % de los apartamentos, el 34,0 % de los campings y el 5,1 % de los albergues. Y varía mucho de un mes a otro: en diciembre de 2025 bajó un 1,5 % y en octubre de 2026 subió un 9,7 % (dato provisional).",
+        "por_que": "El turismo trae visitantes, pero visitar no es lo mismo que vivir: estos datos miden noches de alojamiento, no cuántas personas se instalan ni cuántos empleos estables hay. Para saber si un pueblo se repuebla hay que mirar el Padrón y los saldos migratorios.",
+        "concepto": "alojamientos_extrahoteleros",
+        "enlace": "https://www.ine.es/dyngs/Prensa/EOAT1026.htm"
+      }
+    },
+    {
+      "id": "nomenclator",
+      "verdaderas": [
+        "El Nomenclátor del INE da la población de cada núcleo, no solo la de cada municipio.",
+        "Para el INE, un núcleo de población son al menos diez edificaciones que forman calles o plazas."
+      ],
+      "falsa": "Para el INE, un núcleo de población es cualquier grupo de tres casas.",
+      "correccion": "Son al menos diez edificaciones (con una excepción: menos de diez si viven más de 50 personas).",
+      "fuente": "INE, Nomenclátor del Padrón Continuo.",
+      "explicacion": {
+        "significa": "El Padrón da la población de cada municipio, pero el Nomenclátor baja un escalón: la de cada núcleo y entidad. Un municipio puede tener varios núcleos, y un núcleo es un conjunto de al menos diez edificaciones que forman calles, plazas u otras vías urbanas.",
+        "por_que": "Es la herramienta para mirar la España vaciada a escala de aldea. Los datos los comunican los ayuntamientos al INE al menos una vez al año, y para algunos municipios no hay datos por debajo del nivel municipal anteriores a 2002, porque el INE no disponía de sus ficheros del Padrón.",
+        "concepto": "padron",
+        "enlace": "https://www.ine.es/dynt3/metadatos/es/RespuestaDatos.html?oper=189"
+      }
+    }
+  ]
+}

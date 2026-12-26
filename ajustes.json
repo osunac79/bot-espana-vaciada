@@ -1,0 +1,14 @@
+{
+  "hora_publicacion": 10,
+  "zona_horaria": "Europe/Madrid",
+  "dias_maximos": 7,
+  "puntos_por_acierto": 10,
+  "ranking": true,
+  "limite_caracteres": 2000,
+  "hashtags": "#EspañaVaciada #DatosINE #Juego",
+  "juegos_desactivados": [],
+  "visibilidad_pregunta": "public",
+  "visibilidad_respuestas": "unlisted",
+  "ine_tabla_municipios": "2915",
+  "largo_maximo_explicacion": 1500
+}
