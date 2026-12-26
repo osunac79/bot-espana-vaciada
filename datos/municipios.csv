@@ -113,8 +113,6 @@ Ajamil de Cameros,"Rioja, La",75,2026,61,62
 Ajangiz,Bizkaia,465,2026,418,482
 Ajofrín,Toledo,2434,2026,2173,2244
 Alacant/Alicante,Alicante/Alacant,372249,2026,276886,331577
-Alacant/Alicante,Alicante/Alacant,337304,2021,276886,331577
-Alacant/Alicante,Alicante/Alacant,0,2021,2,0
 Alacón,Teruel,213,2026,457,264
 Aladrén,Zaragoza,63,2026,77,52
 Alaejos,Valladolid,1427,2026,1614,1382
@@ -146,8 +144,6 @@ Alba de Cerrato,Palencia,78,2026,101,86
 Alba de Tormes,Salamanca,5207,2026,4654,5166
 Alba de Yeltes,Salamanca,195,2026,284,220
 Albacete,Albacete,175191,2026,149667,173050
-Albacete,Albacete,172722,2021,149667,173050
-Albacete,Albacete,-1,2021,1,0
 "Albagés, L'",Lleida,350,2026,510,375
 Albaida,Valencia/València,6195,2026,5828,5908
 Albaida del Aljarafe,Sevilla,3221,2026,1820,3193
@@ -479,8 +475,6 @@ Almendralejo,Badajoz,34941,2026,27610,33468
 Almendros,Cuenca,229,2026,340,225
 Almensilla,Sevilla,6661,2026,3110,6008
 Almería,Almería,207540,2026,168945,196851
-Almería,Almería,200753,2021,168945,196851
-Almería,Almería,0,2021,0,1
 Almiserà,Valencia/València,271,2026,270,258
 Almochuel,Zaragoza,26,2026,50,29
 Almodóvar del Campo,Ciudad Real,5596,2026,7452,6139
@@ -879,8 +873,6 @@ Añón de Moncayo,Zaragoza,210,2026,304,213
 Babilafuente,Salamanca,930,2026,986,911
 Bacares,Almería,209,2026,291,232
 Badajoz,Badajoz,151087,2026,136136,150530
-Badajoz,Badajoz,150610,2021,136136,150530
-Badajoz,Badajoz,0,2021,0,0
 Badalona,Barcelona,233943,2026,208944,217741
 Badarán,"Rioja, La",474,2026,729,502
 Badia del Vallès,Barcelona,13041,2026,15533,13417
@@ -948,8 +940,6 @@ Barbuñales,Huesca,91,2026,112,95
 Barca,Soria,108,2026,139,103
 Barcarrota,Badajoz,3414,2026,3742,3580
 Barcelona,Barcelona,1729553,2026,1496266,1620343
-Barcelona,Barcelona,1636732,2021,1496266,1620343
-Barcelona,Barcelona,-2,2021,0,0
 Barceo,Salamanca,46,2026,70,46
 Barchín del Hoyo,Cuenca,98,2026,131,87
 Barcial de la Loma,Valladolid,95,2026,160,96
@@ -1246,8 +1236,6 @@ Bigastro,Alicante/Alacant,7713,2026,4910,6702
 Bigues i Riells del Fai,Barcelona,10294,2026,5436,9003
 Bijuesca,Zaragoza,94,2026,129,98
 Bilbao,Bizkaia,354095,2026,354271,345821
-Bilbao,Bizkaia,346405,2021,354271,345821
-Bilbao,Bizkaia,-1,2021,-1,0
 Bimenes,Asturias,1619,2026,2174,1700
 Binaced,Huesca,1707,2026,1589,1555
 Binissalem,"Balears, Illes",9397,2026,5193,8316
@@ -1421,8 +1409,6 @@ Burgo de Osma-Ciudad de Osma,Soria,5329,2026,4966,4926
 "Burgo, El",Málaga,1756,2026,1982,1823
 Burgohondo,Ávila,1257,2026,1200,1196
 Burgos,Burgos,178733,2026,163358,175921
-Burgos,Burgos,174051,2021,163358,175921
-Burgos,Burgos,-1,2021,0,0
 Burgui/Burgi,Navarra,178,2026,236,208
 Burguillos,Sevilla,7530,2026,3514,6618
 Burguillos de Toledo,Toledo,3951,2026,965,3184
@@ -1937,8 +1923,6 @@ Castelló d'Empúries,Girona,12467,2026,6266,10820
 Castelló de Farfanya,Lleida,565,2026,587,538
 Castelló de Rugat,Valencia/València,2362,2026,2057,2275
 Castelló de la Plana/Castellón de la Plana,Castellón/Castelló,188045,2026,142285,170888
-Castelló de la Plana/Castellón de la Plana,Castellón/Castelló,172589,2021,142285,170888
-Castelló de la Plana/Castellón de la Plana,Castellón/Castelló,-1,2021,2,1
 Castelnou,Teruel,104,2026,98,160
 Castelserás,Teruel,822,2026,858,831
 Castielfabib,Valencia/València,267,2026,519,306
@@ -2106,7 +2090,6 @@ Cerceda,"Coruña, A",5176,2026,5573,5023
 Cercedilla,Madrid,7754,2026,5644,6948
 Cercs,Barcelona,1249,2026,1454,1152
 Cerdanyola del Vallès,Barcelona,58959,2026,52778,57740
-Cerdedo,Pontevedra,1781,2016,2566,
 Cerdedo-Cotobade,Pontevedra,5667,2026,,5815
 Cerdido,"Coruña, A",1004,2026,1668,1126
 Cerdà,Valencia/València,371,2026,287,334
@@ -2142,7 +2125,6 @@ Cervià de Ter,Girona,1034,2026,607,948
 Cervià de les Garrigues,Lleida,659,2026,845,648
 Cervo,Lugo,4141,2026,5082,4227
 Cespedosa de Tormes,Salamanca,480,2026,650,490
-Cesuras,"Coruña, A",2131,2013,2646,
 Cetina,Zaragoza,546,2026,730,592
 Ceuta,Ceuta,84207,2026,75241,85144
 Ceutí,Murcia,13326,2026,7305,11565
@@ -2236,8 +2218,6 @@ Cistella,Girona,299,2026,231,300
 Cistierna,León,2829,2026,4418,3150
 Cistérniga,Valladolid,9700,2026,3780,9049
 Ciudad Real,Ciudad Real,76777,2026,60243,74743
-Ciudad Real,Ciudad Real,75104,2021,60243,74743
-Ciudad Real,Ciudad Real,-1,2021,-1,0
 Ciudad Rodrigo,Salamanca,11818,2026,14556,12513
 Ciutadella de Menorca,"Balears, Illes",32746,2026,22925,29223
 Ciutadilla,Lleida,188,2026,213,206
@@ -2375,8 +2355,6 @@ Cortes y Graena,Granada,937,2026,1073,993
 Corullón,León,782,2026,1211,914
 Coruña del Conde,Burgos,94,2026,173,112
 "Coruña, A","Coruña, A",254031,2026,241769,244850
-"Coruña, A","Coruña, A",245468,2021,241769,244850
-"Coruña, A","Coruña, A",-1,2021,-1,0
 Corvera de Asturias,Asturias,15988,2026,16118,15721
 Corvera de Toranzo,Cantabria,2306,2026,2046,2041
 Corçà,Girona,1265,2026,1153,1253
@@ -2390,7 +2368,6 @@ Cosuenda,Zaragoza,355,2026,415,367
 Cotanes del Monte,Zamora,77,2026,162,106
 Cotes,Valencia/València,321,2026,369,332
 Cotillas,Albacete,119,2026,207,128
-Cotobade,Pontevedra,4290,2016,4786,
 Covaleda,Soria,1532,2026,2043,1720
 Covarrubias,Burgos,513,2026,629,545
 Covelo,Pontevedra,2474,2026,4046,2417
@@ -2438,8 +2415,6 @@ Cucalón,Teruel,80,2026,76,80
 Cudillero,Asturias,4854,2026,6127,5078
 Cuelgamures,Zamora,76,2026,143,86
 Cuenca,Cuenca,53781,2026,45707,54898
-Cuenca,Cuenca,53988,2021,45707,54898
-Cuenca,Cuenca,-1,2021,1,0
 Cuenca de Campos,Valladolid,173,2026,292,226
 "Cuerlas, Las",Zaragoza,40,2026,97,39
 Cuerva,Toledo,1242,2026,1311,1335
@@ -2475,12 +2450,8 @@ Càlig,Castellón/Castelló,2069,2026,1744,1945
 Cànoves i Samalús,Barcelona,3440,2026,1870,2995
 Càrcer,Valencia/València,1812,2026,2070,1876
 Cáceres,Cáceres,97695,2026,82235,96068
-Cáceres,Cáceres,95418,2021,82235,96068
-Cáceres,Cáceres,-1,2021,5,0
 Cádiar,Granada,1416,2026,1588,1469
 Cádiz,Cádiz,109398,2026,140061,116979
-Cádiz,Cádiz,114244,2021,140061,116979
-Cádiz,Cádiz,-1,2021,-2,-1
 Cájar,Granada,5589,2026,3239,5070
 Cárcar,Navarra,1134,2026,1244,1039
 Cárcheles,Jaén,1286,2026,1537,1373
@@ -2493,8 +2464,6 @@ Cáñar,Granada,411,2026,340,343
 Cóbdar,Almería,157,2026,227,143
 Cómpeta,Málaga,3862,2026,2793,3745
 Córdoba,Córdoba,323770,2026,313463,325708
-Córdoba,Córdoba,322071,2021,313463,325708
-Córdoba,Córdoba,-1,2021,1,0
 Cózar,Ciudad Real,905,2026,1296,973
 Cúllar,Granada,3914,2026,4836,4171
 Cúllar Vega,Granada,7973,2026,3499,7378
@@ -2543,8 +2512,6 @@ Doneztebe/Santesteban,Navarra,1841,2026,1359,1729
 Donhierro,Segovia,70,2026,105,91
 Donjimeno,Ávila,65,2026,138,79
 Donostia/San Sebastián,Gipuzkoa,190134,2026,180277,186665
-Donostia/San Sebastián,Gipuzkoa,188102,2021,180277,186665
-Donostia/San Sebastián,Gipuzkoa,0,2021,1,0
 Donvidas,Ávila,34,2026,68,33
 Dos Aguas,Valencia/València,329,2026,406,355
 Dos Hermanas,Sevilla,145169,2026,97324,133168
@@ -3137,8 +3104,6 @@ Gines,Sevilla,13815,2026,9895,13471
 Ginestar,Tarragona,827,2026,837,762
 "Gineta, La",Albacete,2716,2026,2043,2448
 Girona,Girona,109229,2026,73637,100266
-Girona,Girona,101932,2021,73637,100266
-Girona,Girona,-1,2021,1,1
 Gironella,Barcelona,5115,2026,4867,4834
 Gisclareny,Barcelona,28,2026,26,26
 Gistaín,Huesca,119,2026,175,149
@@ -3178,8 +3143,6 @@ Graja de Iniesta,Cuenca,359,2026,329,365
 Grajal de Campos,León,192,2026,306,223
 Grajera,Segovia,271,2026,97,223
 Granada,Granada,239237,2026,244486,232208
-Granada,Granada,231775,2021,244486,232208
-Granada,Granada,-1,2021,0,0
 "Granada de Río-Tinto, La",Huelva,227,2026,222,235
 "Granada, La",Barcelona,2284,2026,1329,2130
 "Granadella, La",Lleida,728,2026,810,728
@@ -3217,8 +3180,6 @@ Griñón,Madrid,10889,2026,4488,10178
 Grávalos,"Rioja, La",196,2026,273,179
 Guadahortuna,Granada,1836,2026,2262,1924
 Guadalajara,Guadalajara,93723,2026,66103,84910
-Guadalajara,Guadalajara,87064,2021,66103,84910
-Guadalajara,Guadalajara,0,2021,-6,1
 Guadalaviar,Teruel,240,2026,287,242
 Guadalcanal,Sevilla,2480,2026,2970,2646
 Guadalcázar,Córdoba,1596,2026,1168,1578
@@ -3437,8 +3398,6 @@ Huarte/Uharte,Navarra,8097,2026,2862,7014
 Huecas,Toledo,921,2026,474,683
 Huelma,Jaén,5445,2026,6232,5845
 Huelva,Huelva,144562,2026,140985,144258
-Huelva,Huelva,142538,2021,140985,144258
-Huelva,Huelva,-1,2021,0,-1
 Huelves,Cuenca,112,2026,70,51
 "Huerce, La",Guadalajara,51,2026,41,44
 Huerta,Salamanca,291,2026,275,299
@@ -3453,8 +3412,6 @@ Huerto,Huesca,221,2026,263,218
 Huesa,Jaén,2375,2026,2719,2527
 Huesa del Común,Teruel,54,2026,135,67
 Huesca,Huesca,55960,2026,45653,52463
-Huesca,Huesca,53429,2021,45653,52463
-Huesca,Huesca,-1,2021,0,0
 Huete,Cuenca,1833,2026,2229,1777
 Hueva,Guadalajara,107,2026,142,130
 Humada,Burgos,114,2026,233,121
@@ -3594,8 +3551,6 @@ Jaurrieta,Navarra,176,2026,254,191
 Javier,Navarra,95,2026,119,106
 Jayena,Granada,960,2026,1342,1104
 Jaén,Jaén,112581,2026,110781,113457
-Jaén,Jaén,111932,2021,110781,113457
-Jaén,Jaén,-1,2021,1,-1
 Jerez de la Frontera,Cádiz,214622,2026,183677,212879
 Jerez de los Caballeros,Badajoz,9094,2026,9594,9367
 Jerte,Cáceres,1166,2026,1302,1266
@@ -3764,8 +3719,6 @@ Lezaun,Navarra,249,2026,278,242
 Lezo,Gipuzkoa,6217,2026,5799,6045
 Lezuza,Albacete,1256,2026,1762,1398
 León,León,124662,2026,138006,124772
-León,León,122051,2021,138006,124772
-León,León,-2,2021,-1,0
 Librilla,Murcia,6049,2026,3908,5196
 Libros,Teruel,114,2026,161,101
 Liceras,Soria,48,2026,62,52
@@ -3808,8 +3761,6 @@ Llaurí,Valencia/València,1233,2026,118,1209
 Llavorsí,Lleida,343,2026,285,352
 Lledó,Teruel,161,2026,201,172
 Lleida,Lleida,148485,2026,112194,137856
-Lleida,Lleida,140080,2021,112194,137856
-Lleida,Lleida,0,2021,0,0
 Llera,Badajoz,778,2026,969,860
 Llerena,Badajoz,5616,2026,5621,5758
 Llers,Girona,1341,2026,954,1239
@@ -3850,8 +3801,6 @@ Lodosa,Navarra,5072,2026,4598,4764
 Loeches,Madrid,9601,2026,2985,8673
 Logrosán,Cáceres,1829,2026,2492,2007
 Logroño,"Rioja, La",152550,2026,128493,151113
-Logroño,"Rioja, La",150808,2021,128493,151113
-Logroño,"Rioja, La",-1,2021,1,0
 Loiu,Bizkaia,2324,2026,1885,2416
 Loja,Granada,21292,2026,19701,20371
 Loma de Ucieza,Palencia,182,2026,328,198
@@ -3897,8 +3846,6 @@ Luena,Cantabria,576,2026,956,601
 Luesia,Zaragoza,326,2026,443,310
 Luesma,Zaragoza,43,2026,23,34
 Lugo,Lugo,101382,2026,88235,98025
-Lugo,Lugo,97613,2021,88235,98025
-Lugo,Lugo,-1,2021,1,0
 Lugros,Granada,307,2026,406,332
 "Luisiana, La",Sevilla,4623,2026,4344,4572
 Lumbier,Navarra,1355,2026,1434,1317
@@ -3934,8 +3881,6 @@ Madarcos,Madrid,65,2026,21,47
 Maderuelo,Segovia,97,2026,163,97
 Madremanya,Girona,261,2026,185,282
 Madrid,Madrid,3486621,2026,2882860,3223334
-Madrid,Madrid,3305408,2021,2882860,3223334
-Madrid,Madrid,-1,2021,0,1
 Madridanos,Zamora,458,2026,566,471
 Madridejos,Toledo,10117,2026,10500,10532
 Madrigal de la Vera,Cáceres,1562,2026,1677,1595
@@ -4538,8 +4483,6 @@ Mura,Barcelona,236,2026,217,223
 Muras,Lugo,573,2026,1151,636
 Murchante,Navarra,4257,2026,3070,4088
 Murcia,Murcia,486453,2026,357166,447182
-Murcia,Murcia,460349,2021,357166,447182
-Murcia,Murcia,0,2021,1,1
 Murero,Zaragoza,100,2026,149,107
 Murias de Paredes,León,342,2026,657,395
 Muriel,Valladolid,103,2026,214,139
@@ -4579,8 +4522,6 @@ Muñosancho,Ávila,83,2026,167,96
 Muñotello,Ávila,58,2026,128,62
 Muñoveros,Segovia,126,2026,194,154
 Málaga,Málaga,603715,2026,531565,571026
-Málaga,Málaga,577405,2021,531565,571026
-Málaga,Málaga,0,2021,0,0
 Málaga del Fresno,Guadalajara,187,2026,212,183
 Mélida,Navarra,730,2026,814,747
 Méntrida,Toledo,6809,2026,2105,4957
@@ -4925,16 +4866,11 @@ Otos,Valencia/València,440,2026,526,446
 Otxandio,Bizkaia,1317,2026,1010,1296
 Otívar,Granada,1008,2026,1043,1029
 Ourense,Ourense,106719,2026,108647,105505
-Ourense,Ourense,104596,2021,108647,105505
-Ourense,Ourense,-1,2021,0,0
 Ourol,Lugo,929,2026,1577,1018
 Outeiro de Rei,Lugo,5417,2026,4256,5093
 Outes,"Coruña, A",5987,2026,8634,6412
 Oviedo,Asturias,225774,2026,200411,220020
-Oviedo,Asturias,217552,2021,200411,220020
-Oviedo,Asturias,-1,2021,0,0
 Oyón-Oion,Araba/Álava,3527,2026,2328,3368
-Oza dos Ríos,"Coruña, A",3204,2013,3208,
 Oza-Cesuras,"Coruña, A",5201,2026,,5155
 Oímbra,Ourense,1670,2026,2021,1766
 Oña,Burgos,907,2026,1620,1024
@@ -4983,16 +4919,12 @@ Palazuelos de Eresma,Segovia,6216,2026,3123,5308
 Palazuelos de Muñó,Burgos,47,2026,66,52
 Palazuelos de la Sierra,Burgos,93,2026,70,82
 Palencia,Palencia,78414,2026,80613,78629
-Palencia,Palencia,77090,2021,80613,78629
-Palencia,Palencia,-1,2021,0,0
 Palencia de Negrilla,Salamanca,141,2026,196,157
 Palenciana,Córdoba,1444,2026,1571,1481
 Palenzuela,Palencia,216,2026,318,211
 "Pallaresos, Els",Tarragona,5052,2026,2537,4739
 Pallejà,Barcelona,12139,2026,7258,11486
 Palma,"Balears, Illes",437705,2026,333925,409661
-Palma,"Balears, Illes",419366,2021,333925,409661
-Palma,"Balears, Illes",-1,2021,2,1
 "Palma d'Ebre, La",Tarragona,336,2026,419,353
 "Palma de Cervelló, La",Barcelona,3041,2026,2607,2982
 Palma de Gandía,Valencia/València,1958,2026,1575,1543
@@ -5000,8 +4932,6 @@ Palma de Gandía,Valencia/València,1958,2026,1575,1543
 Palma del Río,Córdoba,20528,2026,19266,21159
 "Palmar de Troya, El",Sevilla,2304,2026,,
 "Palmas de Gran Canaria, Las","Palmas, Las",384340,2026,358518,378517
-"Palmas de Gran Canaria, Las","Palmas, Las",378675,2021,358518,378517
-"Palmas de Gran Canaria, Las","Palmas, Las",-1,2021,1,0
 Palmera,Valencia/València,1063,2026,532,1047
 Palo,Huesca,29,2026,27,27
 Palol de Revardit,Girona,463,2026,386,467
@@ -5018,8 +4948,6 @@ Pals,Girona,2521,2026,1912,2461
 Pampaneira,Granada,330,2026,345,321
 Pampliega,Burgos,292,2026,412,282
 Pamplona/Iruña,Navarra,211402,2026,182666,199066
-Pamplona/Iruña,Navarra,203081,2021,182666,199066
-Pamplona/Iruña,Navarra,0,2021,1,1
 Pancorbo,Burgos,435,2026,491,436
 Pancrudo,Teruel,108,2026,167,110
 Paniza,Zaragoza,585,2026,697,634
@@ -5369,8 +5297,6 @@ Pontedeva,Ourense,457,2026,708,554
 "Pontenova, A",Lugo,2073,2026,3389,2283
 "Pontes de García Rodríguez, As","Coruña, A",9806,2026,12488,10237
 Pontevedra,Pontevedra,83932,2026,75212,82802
-Pontevedra,Pontevedra,83114,2021,75212,82802
-Pontevedra,Pontevedra,0,2021,1,0
 Pontils,Tarragona,135,2026,148,114
 Pontons,Barcelona,552,2026,363,458
 Ponts,Lleida,2712,2026,2382,2604
@@ -5949,8 +5875,6 @@ Sahagún,León,2395,2026,3112,2517
 Sahún,Huesca,320,2026,289,294
 Sajazarra,"Rioja, La",125,2026,139,130
 Salamanca,Salamanca,146984,2026,158556,143978
-Salamanca,Salamanca,143269,2021,158556,143978
-Salamanca,Salamanca,-1,2021,0,0
 Salar,Granada,2599,2026,2781,2639
 Salares,Málaga,190,2026,208,174
 Salas,Asturias,4798,2026,6938,5084
@@ -6320,8 +6244,6 @@ Santa Cruz de Nogueras,Teruel,24,2026,26,37
 Santa Cruz de Paniagua,Cáceres,285,2026,450,315
 Santa Cruz de Pinares,Ávila,165,2026,218,141
 Santa Cruz de Tenerife,Santa Cruz de Tenerife,212301,2026,215132,204856
-Santa Cruz de Tenerife,Santa Cruz de Tenerife,208563,2021,215132,204856
-Santa Cruz de Tenerife,Santa Cruz de Tenerife,0,2021,1,1
 Santa Cruz de Yanguas,Soria,55,2026,61,58
 Santa Cruz de la Palma,Santa Cruz de Tenerife,15713,2026,18204,15674
 Santa Cruz de la Salceda,Burgos,155,2026,192,140
@@ -6410,8 +6332,6 @@ Santacara,Navarra,891,2026,1050,886
 Santaella,Córdoba,4612,2026,5878,6014
 Santaliestra y San Quílez,Huesca,85,2026,95,81
 Santander,Cantabria,176509,2026,184264,172044
-Santander,Cantabria,172221,2021,184264,172044
-Santander,Cantabria,-1,2021,0,0
 Santanyí,"Balears, Illes",13137,2026,8957,12112
 Santas Martas,León,755,2026,1014,757
 Santed,Zaragoza,70,2026,80,61
@@ -6514,8 +6434,6 @@ Sediles,Zaragoza,110,2026,102,95
 Segart,Valencia/València,176,2026,212,158
 Segorbe,Castellón/Castelló,10090,2026,7839,8878
 Segovia,Segovia,53240,2026,54034,51683
-Segovia,Segovia,51258,2021,54034,51683
-Segovia,Segovia,-2,2021,0,0
 Segura,Gipuzkoa,1498,2026,1247,1432
 Segura de León,Badajoz,1756,2026,2296,1921
 Segura de Toro,Cáceres,178,2026,205,187
@@ -6579,8 +6497,6 @@ Setiles,Guadalajara,76,2026,162,76
 "Seu d'Urgell, La",Lleida,13335,2026,10943,12041
 Seva,Barcelona,3848,2026,2510,3472
 Sevilla,Sevilla,700722,2026,700716,688711
-Sevilla,Sevilla,684234,2021,700716,688711
-Sevilla,Sevilla,-1,2021,0,0
 Sevilla la Nueva,Madrid,9833,2026,3632,9095
 Sevilleja de la Jara,Toledo,630,2026,1056,698
 Sidamon,Lleida,744,2026,527,733
@@ -6659,8 +6575,6 @@ Soraluze-Placencia de las Armas,Gipuzkoa,3942,2026,4270,3894
 Sorbas,Almería,2633,2026,2693,2389
 Sordillos,Burgos,21,2026,39,23
 Soria,Soria,41317,2026,34088,39112
-Soria,Soria,39695,2021,34088,39112
-Soria,Soria,0,2021,0,1
 Soriguera,Lleida,451,2026,308,399
 Sorihuela,Salamanca,239,2026,366,273
 Sorihuela del Guadalimar,Jaén,969,2026,1238,1124
@@ -6770,8 +6684,6 @@ Tariego de Cerrato,Palencia,513,2026,561,490
 Tarifa,Cádiz,18510,2026,15481,18169
 Taroda,Soria,45,2026,81,43
 Tarragona,Tarragona,145896,2026,114097,132299
-Tarragona,Tarragona,135436,2021,114097,132299
-Tarragona,Tarragona,-1,2021,1,1
 Tarroja de Segarra,Lleida,162,2026,178,183
 Tarrés,Lleida,125,2026,105,99
 Tartanedo,Guadalajara,135,2026,195,149
@@ -6813,8 +6725,6 @@ Terriente,Teruel,206,2026,184,183
 Terrinches,Ciudad Real,560,2026,970,697
 Terroba,"Rioja, La",31,2026,32,30
 Teruel,Teruel,37075,2026,30491,35691
-Teruel,Teruel,35994,2021,30491,35691
-Teruel,Teruel,-1,2021,1,1
 Terzaga,Guadalajara,25,2026,32,22
 Teulada,Alicante/Alacant,13127,2026,9328,10722
 Teverga,Asturias,1454,2026,2264,1628
@@ -6853,8 +6763,6 @@ Toga,Castellón/Castelló,114,2026,103,100
 "Tojos, Los",Cantabria,367,2026,398,400
 Tolbaños,Ávila,83,2026,136,85
 Toledo,Toledo,87925,2026,68537,84282
-Toledo,Toledo,85449,2021,68537,84282
-Toledo,Toledo,0,2021,1,1
 Tollos,Alicante/Alacant,29,2026,42,56
 Tolocirio,Segovia,39,2026,62,50
 Tolosa,Gipuzkoa,20244,2026,18076,19525
@@ -7053,8 +6961,6 @@ Tosantos,Burgos,46,2026,62,57
 Toses,Girona,205,2026,151,165
 Tosos,Zaragoza,157,2026,200,180
 Tossa de Mar,Girona,6446,2026,4195,5584
-Total capitales de provincia,,15041697,2021,13764841,14898437
-Total capitales de provincia,,-1,2021,0,0
 Totalán,Málaga,793,2026,616,715
 Totana,Murcia,33412,2026,22359,31639
 Totanés,Toledo,359,2026,363,346
@@ -7351,8 +7257,6 @@ Vall de Cardós,Lleida,392,2026,318,372
 Vall-llobrega,Girona,935,2026,377,912
 Vallada,Valencia/València,3154,2026,3151,3036
 Valladolid,Valladolid,305388,2026,319129,298866
-Valladolid,Valladolid,297775,2021,319129,298866
-Valladolid,Valladolid,0,2021,0,0
 Vallanca,Valencia/València,130,2026,235,126
 Vallarta de Bureba,Burgos,40,2026,70,42
 Vallat,Castellón/Castelló,65,2026,57,49
@@ -7452,8 +7356,6 @@ Valverde-Enrique,León,144,2026,219,159
 Valverdejo,Cuenca,84,2026,153,102
 Valverdón,Salamanca,267,2026,281,288
 València,Valencia/València,850520,2026,739014,791413
-València,Valencia/València,789744,2021,739014,791413
-València,Valencia/València,-1,2021,0,0
 Vandellòs i l'Hospitalet de l'Infant,Tarragona,7313,2026,4343,6386
 "Vansa i Fórnols, La",Lleida,182,2026,170,168
 Vara de Rey,Cuenca,456,2026,686,501
@@ -8059,8 +7961,6 @@ Vistabella del Maestrat,Castellón/Castelló,351,2026,453,342
 Vita,Ávila,77,2026,124,87
 Vitigudino,Salamanca,2320,2026,3128,2538
 Vitoria-Gasteiz,Araba/Álava,262854,2026,217358,249176
-Vitoria-Gasteiz,Araba/Álava,253093,2021,217358,249176
-Vitoria-Gasteiz,Araba/Álava,0,2021,0,1
 Viveiro,Lugo,15187,2026,15456,15510
 Vivel del Río Martín,Teruel,67,2026,92,79
 Viver,Castellón/Castelló,1829,2026,1297,1538
@@ -8148,15 +8048,11 @@ Zamarra,Salamanca,69,2026,153,98
 Zamayón,Salamanca,188,2026,208,206
 Zambrana,Araba/Álava,453,2026,364,400
 Zamora,Zamora,60256,2026,65226,61827
-Zamora,Zamora,60297,2021,65226,61827
-Zamora,Zamora,-1,2021,0,-1
 Zamudio,Bizkaia,3479,2026,2900,3236
 Zaorejas,Guadalajara,110,2026,206,125
 Zapardiel de la Cañada,Ávila,80,2026,186,97
 Zapardiel de la Ribera,Ávila,80,2026,139,115
 Zaragoza,Zaragoza,702435,2026,604631,666880
-Zaragoza,Zaragoza,675301,2021,604631,666880
-Zaragoza,Zaragoza,-1,2021,0,0
 Zarapicos,Salamanca,52,2026,67,59
 Zaratamo,Bizkaia,1655,2026,1662,1615
 Zaratán,Valladolid,6446,2026,1400,6212
@@ -8221,8 +8117,6 @@ Zúñiga,Navarra,82,2026,114,112
 Álora,Málaga,13923,2026,12509,12951
 Árchez,Málaga,469,2026,352,391
 Ávila,Ávila,60233,2026,47843,57657
-Ávila,Ávila,57949,2021,47843,57657
-Ávila,Ávila,-1,2021,0,-1
 Écija,Sevilla,39513,2026,37652,39882
 Éjeme,Salamanca,140,2026,199,126
 "Énova, l'",Valencia/València,999,2026,1049,903
