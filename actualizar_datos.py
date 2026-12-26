@@ -28,8 +28,9 @@ from pathlib import Path
 import requests
 
 RAIZ = Path(__file__).resolve().parent
-URL = "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/{tabla}?nult=30"   # últimos 30 datos de cada serie
-TABLAS_POR_DEFECTO = (2850, 2920)      # rango donde están las tablas provinciales
+URL = "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/{tabla}?nult=30"   # (solo para --archivo / pruebas)
+URL_CSV = "https://www.ine.es/jaxiT3/files/t/csv_bd/{tabla}.csv"   # tabla completa, separada por tabuladores
+TABLAS_POR_DEFECTO = (2854, 2920)      # rango donde están las tablas provinciales
 PALABRAS_TOTAL = {"total", "ambos sexos"}
 PALABRAS_SEXO = {"total", "ambos sexos", "hombres", "mujeres"}
 
@@ -89,6 +90,63 @@ def extraer(series):
     return list(filas.values())
 
 
+def _numero(texto):
+    """'1.349' -> 1349 ; '1349,0' -> 1349 ; otra cosa -> None"""
+    t = texto.strip().strip('"').replace(".", "").replace(",", ".")
+    try:
+        return int(round(float(t)))
+    except ValueError:
+        return None
+
+
+def extraer_csv(texto):
+    """Lee un CSV del INE (una tabla provincial) de forma tolerante con el formato:
+    busca en cada línea el municipio (código de 5 cifras + nombre), el sexo, el año y
+    el valor (el último campo). Devuelve filas como `extraer`."""
+    historia = {}     # codigo -> {"municipio": ..., "datos": {anio: valor}}
+    for linea in texto.splitlines():
+        sep = "\t" if "\t" in linea else ";"
+        campos = [c.strip().strip('"').strip() for c in linea.split(sep)]
+        if len(campos) < 3:
+            continue
+        codigo = municipio = ""
+        for c in campos:
+            m = _CODIGO.match(c)
+            if m:
+                codigo, municipio = m.group(1), m.group(2)
+                break
+        if not codigo:
+            continue
+        sexos = [c.lower() for c in campos if c.lower() in PALABRAS_SEXO]
+        if sexos and not any(s in PALABRAS_TOTAL for s in sexos):
+            continue
+        anio = None
+        for c in campos:
+            m = re.search(r"\b(19\d\d|20\d\d)\b", c)
+            if m and not _CODIGO.match(c):
+                anio = int(m.group(1))
+                break
+        valor = _numero(campos[-1])
+        if anio is None or valor is None:
+            continue
+        reg = historia.setdefault(codigo, {"municipio": municipio, "datos": {}})
+        reg["datos"][anio] = valor
+    filas = []
+    for codigo, reg in historia.items():
+        ultimo = max(reg["datos"])
+        filas.append({"municipio": reg["municipio"], "provincia": PROVINCIAS.get(codigo[:2], ""),
+                      "habitantes": reg["datos"][ultimo], "anio": ultimo,
+                      "hab_2000": reg["datos"].get(2000, ""), "hab_2018": reg["datos"].get(2018, "")})
+    return filas
+
+
+def descargar_csv(tabla):
+    r = requests.get(URL_CSV.format(tabla=tabla), timeout=120)
+    if r.status_code != 200:
+        return None
+    return r.content.decode("utf-8-sig", errors="replace")
+
+
 def descargar_tabla(tabla):
     r = requests.get(URL.format(tabla=tabla), timeout=120)
     if r.status_code != 200:
@@ -124,20 +182,21 @@ def principal():
         mostradas = 0
         tablas_buenas = 0
         for tabla in range(desde, hasta + 1):
-            series = descargar_tabla(tabla)
-            if not series:
+            texto = descargar_csv(tabla)
+            if not texto:
                 print(f"Tabla {tabla}: no disponible, la salto")
                 continue
-            if mostradas < 3:
-                mostrar(series, tabla)
-                mostradas += 1
-            if args.diagnostico:
-                continue
-            nuevas = extraer(series)
+            nuevas = extraer_csv(texto)
             if nuevas:
                 tablas_buenas += 1
                 print(f"Tabla {tabla}: {len(nuevas)} municipios ({nuevas[0]['provincia'] or '?'})")
                 filas.extend(nuevas)
+            elif mostradas < 4:
+                # tabla sin municipios: enseñamos cómo empieza, por si hay que ajustar el formato
+                mostradas += 1
+                print(f"Tabla {tabla}: sin municipios reconocidos. Así empieza:")
+                for l in texto.splitlines()[:6]:
+                    print("    ", l[:160])
         if args.diagnostico:
             return
         print(f"Tablas con municipios: {tablas_buenas}")
