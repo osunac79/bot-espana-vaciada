@@ -1,7 +1,42 @@
 {
-  "juegos": {},
-  "partida": null,
+  "explicacion_pendiente": null,
+  "juegos": {
+    "mas_o_menos": {
+      "memoria": {}
+    },
+    "verdad_o_trola": {
+      "memoria": {
+        "usadas": [
+          "llegadas"
+        ]
+      },
+      "ultima_vez": "2026-12-26T19:41:06.369524+01:00"
+    }
+  },
+  "partida": {
+    "datos": {
+      "correccion": "Solo alrededor del 40 % venía de otros municipios del país.",
+      "explicacion": {
+        "concepto": "saldo_migratorio",
+        "enlace": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2025/diciembre/la-poblacion-del-medio-rural-crece-en-espana-por-septimo-ano-con.html",
+        "por_que": "Los datos matizan la idea de que todo el crecimiento rural es inmigración extranjera: los extranjeros son el 10,2 % de la población de los pequeños municipios, frente al 14,1 % de la media nacional. En el 83 % de esos municipios el porcentaje queda por debajo de la media nacional, y en el 43 % no llega al 5 %.",
+        "significa": "De los 6.832 municipios con menos de 5.000 habitantes en 2018, 5.398 (el 79 %) tienen hoy más llegadas que salidas, incluso entre los de menos de 100 habitantes. En siete años atrajeron a 447.667 personas, y alrededor del 40 % procedía de otros municipios españoles."
+      },
+      "fuente": "MITECO, con datos del Padrón del INE (dic. 2025).",
+      "letra_falsa": "c",
+      "letras_ciertas": [
+        "a",
+        "b"
+      ],
+      "pregunta_id": "llegadas",
+      "texto_falsa": "Más del 90 % de quienes llegaron a esos pueblos venían de otros municipios españoles."
+    },
+    "inicio": "2026-12-26T19:41:06.369524+01:00",
+    "intentos": {},
+    "juego": "verdad_o_trola",
+    "toot_id": "117854074798736068"
+  },
   "ranking": {},
-  "ultima_notificacion": null,
+  "ultima_notificacion": "7633645",
   "ultimo_cierre": null
 }
