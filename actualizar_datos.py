@@ -147,6 +147,19 @@ def descargar_csv(tabla):
     return r.content.decode("utf-8-sig", errors="replace")
 
 
+def depurar(filas):
+    """Quita lo que no son municipios actuales: filas sin provincia reconocida (tablas que
+    no son municipales) y municipios con último dato antiguo (fusionados o desaparecidos)."""
+    con_provincia = [f for f in filas if f["provincia"]]
+    if not con_provincia:
+        return []
+    ultimo = max(f["anio"] for f in con_provincia)
+    vigentes = [f for f in con_provincia if f["anio"] == ultimo]
+    print(f"Año más reciente: {ultimo}. Municipios vigentes: {len(vigentes)} "
+          f"(descartados: {len(filas) - len(vigentes)})")
+    return vigentes
+
+
 def descargar_tabla(tabla):
     r = requests.get(URL.format(tabla=tabla), timeout=120)
     if r.status_code != 200:
@@ -201,6 +214,7 @@ def principal():
             return
         print(f"Tablas con municipios: {tablas_buenas}")
 
+    filas = depurar(filas)
     if len(filas) < 1000:
         sys.exit(f"ERROR: solo he podido leer {len(filas)} municipios (se esperaban miles). "
                  "Copia el texto de arriba y se ajusta el formato.")
